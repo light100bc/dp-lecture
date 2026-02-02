@@ -1,0 +1,5 @@
+1. conda创建新环境，安装numpy,pandas,sklearn,pytorch,matplotlib
+2. oop，创建一个工厂object，里面存cars，可以给车换颜色，车有已用年限。
+一开始工厂有10辆黄色汽车，都用了10年。存入一辆蓝色，用了11年的骑车。
+最后打印现在有的汽车数量。
+3. 看几遍一元一次mse求最小值证明过程
